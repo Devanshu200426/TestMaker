@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Business logic + data layer. No UI code lives here. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>TestMaker.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Official ADO.NET provider for SQL Server -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The schema script is compiled into the DLL so the app can create the database itself -->
+    <EmbeddedResource Include="..\..\Database\TestMaker_Schema.sql" LogicalName="TestMaker.Core.Schema.sql" Link="Data\TestMaker_Schema.sql" />
+  </ItemGroup>
+
+</Project>

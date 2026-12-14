@@ -1,0 +1,9 @@
+# Normalise line endings so the repo looks the same on Windows and on GitHub
+* text=auto
+*.cs      text diff=csharp
+*.csproj  text
+*.sln     text eol=crlf
+*.sql     text
+*.md      text
+*.csv     text
+*.xlsx    binary
